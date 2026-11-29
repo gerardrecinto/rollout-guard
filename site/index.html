@@ -211,16 +211,6 @@ rollout-guard report</pre>
   </div>
 </div></section>
 
-<section><div class="wrap">
-  <div class="limits">
-    <strong>What this does not do</strong>
-    <ul>
-      <li>It reads exported samples. It does not scrape Prometheus or CloudWatch for you.</li>
-      <li>It acts on thresholds you wrote. A threshold that is wrong for your service is wrong here too.</li>
-      <li>It does not coordinate with a progressive-delivery controller. Use it as a check on top, not instead of canary analysis.</li>
-    </ul>
-  </div>
-</div></section>
 
 <footer><div class="wrap">
   <span>rollout-guard. MIT licensed. Built by <a href="https://github.com/gerardrecinto">Gerard Recinto</a>.</span>
