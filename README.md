@@ -1,5 +1,7 @@
 # rollout-guard
 
+**Live site:** [https://gerardrecinto.github.io/rollout-guard/](https://gerardrecinto.github.io/rollout-guard/)
+
 Watches a deployment's health window right after a release, auto-remediates known failure signatures (rollback, restart, scale), and hands unknown ones to Claude for classification. Dry-run by default, every decision audited.
 
 ## Why
